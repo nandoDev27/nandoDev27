@@ -1,0 +1,399 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --background: #F5F5F5;
+    --titulo: #111111;
+    --texto: #333333;
+    --botao: #3B63FF;
+    --botaoHover: #1F3CCF;
+}
+
+html {
+    scroll-behavior: smooth;
+    /*Descer suavemente*/
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: var(--background);
+}
+
+#imgWhatsapp {
+    width: 40px;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+#imgWhatsapp:hover {
+    transform: translateY(-5px)
+}
+
+header {
+    background-color: var(--background);
+    padding: 2rem 0;
+    width: 80vw;
+    margin: 0 auto;
+}
+
+header h3 {
+    font-size: 1.6em;
+    font-weight: 600;
+}
+
+.alterarMenu {
+    display: none;
+}
+
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    height: 6vh;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    gap: 4rem;
+}
+
+nav ul li {
+    list-style-type: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--texto);
+    font-size: 1.2em;
+    padding-bottom: 0.2rem;
+}
+
+nav ul li a:hover {
+    border-bottom: 1px solid var(--texto);
+}
+
+#alterarMenu {
+    display: none;
+}
+
+section {
+    width: 80vw;
+}
+
+#apresentacao h1 {
+    font-size: 2.2em;
+    font-weight: 600;
+}
+
+#apresentacao {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    margin: 0 auto;
+    padding: 5rem 0;
+}
+
+#informacoes {
+    width: 50%;
+}
+
+#apresentacao p {
+    font-size: 1.2em;
+    margin: 1rem 0;
+    color: var(--texto);
+}
+
+#apresentacao a {
+    display: block;
+    width: 50%;
+    margin: 2rem 0;
+    padding: 0.6rem 1rem;
+    background-color: var(--botao);
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    font-size: 1.2em;
+    text-decoration: none;
+    border-radius: 0.5rem;
+}
+
+#apresentacao a:hover {
+    background-color: var(--botaoHover);
+}
+
+#minhaFoto {
+    width: 25%;
+}
+
+
+#minhaFoto img {
+    display: block;
+    width: 100%;
+    border-radius: 1em;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+}
+
+#projetos {
+    margin: 3rem auto 2.5rem;
+}
+
+#projetos div {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    margin-top: 2.5rem;
+}
+
+.tituloSection {
+    font-size: 2.2em;
+    font-weight: 600;
+}
+
+#projetos article {
+    display: flex;
+    flex-direction: column;
+    width: 30%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .1);
+    border-radius: 0.5rem;
+    padding-bottom: 0.5rem;
+}
+
+#projetos article img {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+.textoProjeto {
+    margin: 1em;
+    color: var(--texto);
+}
+
+.linkProjeto {
+    margin: auto 1em 0;
+    text-decoration: none;
+    color: var(--botao);
+}
+
+.linkProjeto:hover {
+    color: var(--botaoHover);
+}
+
+.linkProjeto .seta {
+    transition: transform 0.3s ease;
+    display: inline-block;
+}
+
+.linkProjeto:hover .seta {
+    transform: translateX(5px);
+}
+
+#sobre {
+    margin: 6em auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+#sobreMim {
+    width: 60%;
+}
+
+#sobreMim p {
+    margin-top: 1rem;
+}
+
+#contato ul li {
+    list-style-type: none;
+    margin-top: 1rem;
+}
+
+#contato a {
+    color: var(--texto);
+}
+
+.tituloLi {
+    font-weight: 600;
+}
+
+footer p {
+    text-align: center;
+    color: var(--texto);
+    padding: 1rem 0;
+}
+
+@media (max-width: 630px) {
+
+    #alterarMenu {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 10vh;
+        right: 0;
+        width: 20vw;
+        height: 18vh;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        gap: 0;
+        margin-right: 1rem;
+        cursor: pointer;
+    }
+
+
+    body {
+        overflow-x: hidden;
+    }
+
+    #apresentacao {
+        flex-direction: column;
+        width: 100%;
+        align-items: center;
+        padding: 5rem 0;
+    }
+
+    #informacoes {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 80%;
+    }
+
+    section {
+        width: 100%;
+    }
+
+    #apresentacao h1 {
+        font-size: 1.6em;
+        text-align: center;
+    }
+
+    #apresentacao p {
+        font-size: 1.1em;
+        text-align: center;
+    }
+
+    #minhaFoto {
+        width: 50%;
+    }
+
+    #projetos div {
+        margin: 2.5rem auto;
+        width: 80%;
+        flex-direction: column;
+        align-items: center;
+        gap: 3em;
+    }
+
+    .tituloSection {
+        text-align: center;
+        font-size: 1.8em;
+    }
+
+    #projetos article {
+        width: 70%;
+        text-align: center;
+    }
+
+    #sobre {
+        flex-direction: column;
+        align-items: center;
+        gap: 3em;
+    }
+}
+
+@media(min-width: 630px) and (max-width: 700px) {
+
+    #alterarMenu {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 10vh;
+        right: 0;
+        width: 20vw;
+        height: 18vh;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        gap: 0;
+        margin-right: 1rem;
+    }
+
+    #apresentacao h1 {
+        font-size: 1.9em;
+    }
+
+    #minhaFoto {
+        width: 40%;
+    }
+
+    .textoProjeto {
+        font-size: 1em;
+    }
+
+    #sobre {
+        flex-direction: column;
+        align-items: center;
+        gap: 3em;
+    }
+
+    #sobre h3 {
+        text-align: center;
+    }
+
+}
+
+
+@media (min-width: 700px) and (max-width: 900px) {
+
+    #alterarMenu {
+        display: block;
+    }
+
+    .menu {
+        display: none;
+        position: absolute;
+        top: 10vh;
+        right: 0;
+        width: 20vw;
+        height: 18vh;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-around;
+        gap: 0;
+        margin-right: 1rem;
+    }
+
+    #apresentacao h1 {
+        font-size: 1.9em;
+    }
+
+    #minhaFoto {
+        width: 40%;
+    }
+}
+
+@media (min-width: 900px) and (max-width: 1000px) {
+
+    #apresentacao h1 {
+        font-size: 1.9em;
+    }
+
+    #minhaFoto {
+        width: 35%;
+    }
+}
